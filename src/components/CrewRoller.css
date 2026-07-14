@@ -1,0 +1,33 @@
+.roller-container {
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 400px;
+}
+
+.roll-btn {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.roll-btn:hover {
+  background: #ff9f1c;
+}
+
+.rolled-display {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+}

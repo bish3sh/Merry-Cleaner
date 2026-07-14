@@ -1,0 +1,20 @@
+.app-container {
+  text-align: center;
+  /* background: linear-gradient(135deg, #ffcad4, #bde0fe); */
+  /* background-image: url('https://wallpapercave.com/wp/wp7434328.jpg'); */
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+    url("https://wallpapercave.com/wp/wp7434328.jpg") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #d8f557;
+  text-shadow: 2px 2px #fff;
+}
